@@ -10,7 +10,7 @@
 
     <TextView
         android:id="@+id/tvTitleDialog"
-        android:text="Edit Tugas"
+        android:text="Tambah Tugas Baru"
         android:textSize="20sp"
         android:textStyle="bold"
         android:textColor="#000"
