@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/rootDialog"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@drawable/bg_dialog"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <TextView
+        android:id="@+id/tvTitleDialog"
+        android:text="Edit Tugas"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#000"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <!-- Judul Tugas Field with Legend -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_edit_text"
+            android:padding="12dp"
+            android:paddingTop="18dp"
+            android:layout_marginTop="8dp">
+
+            <EditText
+                android:id="@+id/etTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@android:color/transparent"
+                android:hint=""
+                android:textSize="14sp"
+                android:textColor="#000"
+                android:padding="0dp" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:background="#FFFF"
+            android:paddingStart="6dp"
+            android:paddingEnd="6dp"
+            android:text="Judul Tugas"
+            android:textColor="#9E9E9E"
+            android:textSize="12sp" />
+    </FrameLayout>
+
+    <!-- Deskripsi Field with Legend -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_edit_text"
+            android:padding="12dp"
+            android:paddingTop="18dp"
+            android:layout_marginTop="8dp">
+
+            <EditText
+                android:id="@+id/etDescription"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@android:color/transparent"
+                android:hint=""
+                android:textSize="14sp"
+                android:textColor="#000"
+                android:padding="0dp" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:background="#FFFF"
+            android:paddingStart="6dp"
+            android:paddingEnd="6dp"
+            android:text="Deskripsi (Opsional)"
+            android:textColor="#9E9E9E"
+            android:textSize="12sp" />
+    </FrameLayout>
+
+    <!-- Deadline Field with Legend -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_edit_text"
+            android:padding="12dp"
+            android:paddingTop="18dp"
+            android:layout_marginTop="8dp">
+
+            <EditText
+                android:id="@+id/etDeadline"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_toStartOf="@id/btnPickDate"
+                android:layout_marginEnd="8dp"
+                android:background="@android:color/transparent"
+                android:hint=""
+                android:inputType="none"
+                android:textSize="14sp"
+                android:textColor="#000"
+                android:padding="0dp"
+                android:focusable="false"
+                android:clickable="true" />
+
+            <ImageView
+                android:id="@+id/btnPickDate"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:src="@drawable/ic_calender"
+                app:tint="#9E9E9E" />
+        </RelativeLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:background="#FFFF"
+            android:paddingStart="6dp"
+            android:paddingEnd="6dp"
+            android:text="Deadline"
+            android:textColor="#9E9E9E"
+            android:textSize="12sp" />
+    </FrameLayout>
+
+    <!-- Buttons -->
+    <LinearLayout
+        android:orientation="horizontal"
+        android:gravity="end"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp">
+
+        <TextView
+            android:id="@+id/btnCancel"
+            android:text="Batal"
+            android:textColor="#5E35B1"
+            android:padding="10dp"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <TextView
+            android:id="@+id/btnSave"
+            android:text="Simpan"
+            android:textColor="#5E35B1"
+            android:padding="10dp"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:layout_marginStart="16dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+    </LinearLayout>
+</LinearLayout>

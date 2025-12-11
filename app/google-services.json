@@ -1,0 +1,106 @@
+{
+  "project_info": {
+    "project_number": "641508664838",
+    "firebase_url": "https://akhyarproject-fb2d6-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "akhyarproject-fb2d6",
+    "storage_bucket": "akhyarproject-fb2d6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:641508664838:android:d207f479b923c6300b0587",
+        "android_client_info": {
+          "package_name": "com.akhyar"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAOQn9mxcPqqQ61LVjMPhBJfXENFj5Hq8M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:641508664838:android:877395e6386a22e60b0587",
+        "android_client_info": {
+          "package_name": "com.example.mytasks"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAOQn9mxcPqqQ61LVjMPhBJfXENFj5Hq8M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:641508664838:android:17a2c5f4c830bab90b0587",
+        "android_client_info": {
+          "package_name": "com.example.post8"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAOQn9mxcPqqQ61LVjMPhBJfXENFj5Hq8M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:641508664838:android:95d3f506e44b497d0b0587",
+        "android_client_info": {
+          "package_name": "com.example.prak8_310"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAOQn9mxcPqqQ61LVjMPhBJfXENFj5Hq8M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:641508664838:android:18d083ec5ee001f20b0587",
+        "android_client_info": {
+          "package_name": "com.iqb.prak8_313"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAOQn9mxcPqqQ61LVjMPhBJfXENFj5Hq8M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
